@@ -1,4 +1,4 @@
-To create your own mission, write the commands into a file with the .pln extension with one command per line. This file can then be passed into the CollectWSNData class.
+To create your own mission, write the commands into a file with the .pln extension with one command per line. 
 
 | Command  | Description | Parameters |
 | :------------: |:---------------:| :-----:|
