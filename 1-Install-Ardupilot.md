@@ -36,4 +36,4 @@ Copter-4.3.2 is what was used, but you may want to experiment with newer version
        $ git submodule update --init --recursive
        $ Tools/environment_install/install-prereqs-ubuntu.sh -y
        $ . ~/.profile
-<div align="right"> [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/1-Set-Up-Simulation) Go to the next step
+[-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/2-Setup-Simulation) Go to the next step
