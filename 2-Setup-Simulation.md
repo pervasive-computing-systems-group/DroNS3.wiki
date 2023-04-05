@@ -1,3 +1,4 @@
+[<--](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/1-Install-Ardupilot) Go to previous step
 
 These next steps assume that the steps in Setup: Installing Mavros and ArduCopter have been completed, which still work on a non-companion computer system.
 # Configure waf for SITL execution and build copter
@@ -64,3 +65,4 @@ You can then launch the simulator starting at the survey field using:
 
 This launches a 2D simulator for an ardupilot UAV, which is sufficient for simple route testing. 
 
+[-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/3-Install-NS3) Go to next step
