@@ -1,3 +1,4 @@
+[<--](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/Home) Go back to homepage
 
 This section will explain the process of installing MAVROS and ARDUCOPTER onto a linux system. This setup is required for both drones and any system hoping to simulate autopilot code execution. This process has been tested with Ubuntu 20.04.
 
@@ -35,4 +36,4 @@ Copter-4.3.2 is what was used, but you may want to experiment with newer version
        $ git submodule update --init --recursive
        $ Tools/environment_install/install-prereqs-ubuntu.sh -y
        $ . ~/.profile
-
+<div align="right"> [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/1-Set-Up-Simulation) Go to the next step
