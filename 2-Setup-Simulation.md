@@ -9,11 +9,11 @@ SITL enables code to be executed as if appropriate hardware was connected
 
 
 # Launch the simulator
-Use the -w flag to wipe the virtual EEPROM and load default parameters for the vehicle (Must make sure you're in the ardupilot/ArduCopter directory)
+Use the -w flag to wipe the virtual EEPROM and load default parameters for the vehicle (Must be in the ardupilot/ArduCopter directory)
 
        $ sim_vehicle.py -w
 
-Let this command run to completion, then Ctrl-C to end the simulation. You will know the command finished when the only print is a battery status.
+Let this command run to completion, then Ctrl-C to end the simulation. The command is finished when the only print is a battery status.
 
 # Run the simulator
 
@@ -25,7 +25,7 @@ To launch a standard quadcopter in the ardupilot/ArduCopter directory, use:
 
        $ sim_vehicle.py -f quad --console --map --osd
 
-Once everything finishes, you should see several windows open up like below.
+Once everything finishes, several windows should open up like below.
 
 ![Screen Shot 2023-04-03 at 2 05 33 PM](https://user-images.githubusercontent.com/123421742/229615603-fcb87884-f819-4dfd-a4e3-5288400411b5.png)
 
@@ -35,7 +35,7 @@ To verify the simulation is working, run these commands:
 
        mode GUIDED
 
-This sets the UAV to guided mode, keeping your GPS and altitude.
+This sets the UAV to guided mode, keeping GPS and altitude.
 
        arm throttle
 
@@ -43,11 +43,11 @@ This arms the motors.
 
        takeoff 10
 
-This will make the UAV takeoff and climb to an altitude of 10 meters above ground level (AGL). To see all commands, you can run the help command. You can also interact with the UAV by right-clicking on the map.
+This will make the UAV takeoff and climb to an altitude of 10 meters above ground level (AGL). To see all commands, run the help command. Interact with the UAV by right-clicking on the map.
 
 # Add a new location
 
-You can add a new location for the UAV in
+Add a new location for the UAV in
 
        ardupilot/Tools/autotest
 
@@ -59,7 +59,7 @@ Add the following line to make the UAV start at the Mines Survey Field
 
        CSM_SurveyField=39.73989738034448,-105.22151797421623,1804,0
 
-You can then launch the simulator starting at the survey field using:
+Launch the simulator starting at the survey field using:
 
        $ sim_vehicle.py -f quad -L CSM_SurveyField --console --map --osd
 
