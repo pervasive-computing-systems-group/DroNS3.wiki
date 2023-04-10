@@ -27,7 +27,7 @@ Before installation, make sure that python (preferably python3) is installed on 
        $ cd ardupilot
 
 # Checkout a version of Copter.
-Copter-4.3.2 is what was used, but you may want to experiment with newer versions.
+Copter-4.3.2 is what was used, a newer version can be experimented with as well.
 
        $ git checkout Copter-<version number>
 
