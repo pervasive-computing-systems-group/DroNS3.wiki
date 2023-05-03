@@ -36,4 +36,12 @@ Copter-4.3.2 is what was used, a newer version can be experimented with as well.
        $ git submodule update --init --recursive
        $ Tools/environment_install/install-prereqs-ubuntu.sh -y
        $ . ~/.profile
+
+# Configure waf for SITL execution and build copter
+SITL enables code to be executed as if appropriate hardware was connected
+
+       $ ./waf configure --board sitl
+       $ ./waf copter
+
+
 [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/2-Setup-Simulation) Go to the next step
