@@ -1,4 +1,4 @@
-[<--](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/2-Setup-Simulation) Go to previous step
+[<--](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/2-Run-Simulation) Go to previous step
 
 NS3 can be installed by performing the following steps. These steps are verified with Ubuntu 20.04. A great resource to understand NS3 is found [here](https://www.nsnam.org/docs/release/3.36/tutorial/singlehtml/index.html).
 
