@@ -2,6 +2,13 @@
 
 These next steps assume that the steps in Setup: Installing Mavros and ArduCopter have been completed, which still work on a non-companion computer system.
 
+# Launch the simulator
+Use the -w flag to wipe the virtual EEPROM and load default parameters for the vehicle (Must be in the ardupilot/ArduCopter directory)
+
+       $ sim_vehicle.py -w
+
+Let this command run to completion, then Ctrl-C to end the simulation. The command is finished when the only print is a battery status.
+
 # Run the simulator
 
 In order to see all available aircrafts, use:
