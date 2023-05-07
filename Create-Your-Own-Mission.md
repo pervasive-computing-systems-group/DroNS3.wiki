@@ -1,4 +1,4 @@
-[<--](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/3-Install-NS3) Go to previous step
+[<--](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/4-Run-Autopilot) Go to previous step
 
 To create a custom mission, write the commands into a file with the .pln extension with one command per line. 
 
