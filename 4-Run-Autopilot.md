@@ -4,7 +4,11 @@ In one terminal, navigate into the ardupilot/ArduCopter directory, then run it b
 
    `$ sim_vehicle.py -f quad --console --map --osd`
 # Running Autopilot
-In a second terminal, clone this repo, navigate into directory, and run the simulation by entering:
+In a second terminal, clone this repo:
+
+   `$ git clone https://github.com/pervasive-computing-systems-group/DroNS3`
+
+Then navigate into directory, and run the simulation by entering:
 
    `$ python3 simulation.py`
 
