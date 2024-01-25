@@ -14,6 +14,10 @@ Go to the [NS3 releases page](https://www.nsnam.org/releases/), select the chose
 
 Unpack the archive downloaded above in a preferred location.
 
+#Adding drone-to-sensor.cc
+
+In the scratch folder of this repo, you can find a file named drone-to-sensor.cc. Move this file into the scratch folder of NS3.
+
 # Find documentation resources
 
 Back on the releases page for the targeted build, click on the “this link” under the Documentation section to be redirected to a new page that shows documentation resources for the version of NS3 that was downloaded.
