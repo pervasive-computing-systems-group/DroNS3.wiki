@@ -59,4 +59,4 @@ Launch the simulator starting at the survey field using:
 
 This launches a 2D simulator for an ardupilot UAV, which is sufficient for simple route testing. 
 
-[-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/3-Install-NS3) Go to next step
+Go to next step [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/3-Install-NS3)
