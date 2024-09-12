@@ -34,4 +34,4 @@ To build, either follow the Quick Start : Building and testing ns-3 instructions
 
 To get started using NS3, reading through the Conceptual Overview section is recommended. This will explain how the simulator works from a conceptual level and how its parts are used from a practical level.
 
-[-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/4-Run-Autopilot) Go to next step
+Go to next step [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/4-Run-Autopilot)
