@@ -17,4 +17,4 @@ Then navigate into directory, and run the simulation by entering:
 
 The autopilot should be successfully running now. If desired, a custom mission can be used as well.
 
-[-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/Create-Your-Own-Mission) Create your own mission
+Create your own mission [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/Create-Your-Own-Mission)
