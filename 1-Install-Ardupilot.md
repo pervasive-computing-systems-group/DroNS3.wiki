@@ -44,4 +44,4 @@ SITL enables code to be executed as if appropriate hardware was connected
        $ ./waf copter
 
 
-[-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/2-Run-Simulation) Go to the next step
+Go to the next step [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/2-Run-Simulation)
