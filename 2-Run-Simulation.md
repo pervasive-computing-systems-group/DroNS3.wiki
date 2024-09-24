@@ -59,4 +59,14 @@ Launch the simulator starting at the survey field using:
 
 This launches a 2D simulator for an Ardupilot UAV, which is sufficient for simple route testing. 
 
+# Launching Simulator After Initial Build
+
+After the first time you run through these steps, you can quickly launch the simulator using the following commands from the ardupilot root directory:
+
+    cd ArduCopter
+    . ~/.profile
+    sim_vehicle.py -w
+
+You will again see a simple terminal open that configures the vehicle and eventually prints the battery status. Hit Ctr+C and launch the simulator normally.
+
 Go to next step [-->](https://github.com/pervasive-computing-systems-group/DroNS3pilot_sim/wiki/3-Install-NS3)
