@@ -51,7 +51,7 @@ Then open locations.txt with
 
 Add the following line to make the UAV start at the Mines Survey Field
 
-    CSM_SurveyField=39.73989738034448,-105.22151797421623,1804,0
+    CSM_SurveyField=39.739550,-105.222467,1812,0
 
 Launch the simulator starting at the survey field using:
 
